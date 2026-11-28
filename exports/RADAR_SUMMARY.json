@@ -1,17 +1,17 @@
 {
-  "scan_id": "scan_20261128_051745_ce1bc9",
-  "started_at": "2026-11-28T05:17:45.633503+00:00",
-  "finished_at": "2026-11-28T05:17:50.223322+00:00",
+  "scan_id": "scan_20261128_162734_5475d4",
+  "started_at": "2026-11-28T16:27:34.903296+00:00",
+  "finished_at": "2026-11-28T16:28:00.476805+00:00",
   "sources_consulted": [
     "San Agustín Huila · Guadua · Bioconstrucción · Metal · Café · Arte & Exterior",
     "Compradores Café Especial Nacional/Internacional & Clientes Colombia",
     "Workana Colombia & LATAM",
     "Freelancer.co (Tareas & Proyectos)"
   ],
-  "total_found": 146,
+  "total_found": 147,
   "prioridad_count": 120,
   "construir_vender_count": 0,
-  "investigar_count": 26,
+  "investigar_count": 27,
   "observar_count": 0,
   "descartar_count": 3,
   "whatsapp_target": "573222739034",
