@@ -1,7 +1,7 @@
 {
-  "scan_id": "scan_20261227_104740_d09fa5",
-  "started_at": "2026-12-27T10:47:40.695411+00:00",
-  "finished_at": "2026-12-27T10:47:43.216978+00:00",
+  "scan_id": "scan_20261227_173505_e788bd",
+  "started_at": "2026-12-27T17:35:05.763305+00:00",
+  "finished_at": "2026-12-27T17:35:07.851735+00:00",
   "sources_consulted": [
     "San Agustín Huila · Guadua · Bioconstrucción · Metal · Café · Arte & Exterior",
     "Compradores Café Especial Nacional/Internacional & Clientes Colombia",
@@ -9,11 +9,11 @@
     "Freelancer.co (Tareas & Proyectos)"
   ],
   "total_found": 144,
-  "prioridad_count": 112,
+  "prioridad_count": 111,
   "construir_vender_count": 0,
-  "investigar_count": 32,
+  "investigar_count": 33,
   "observar_count": 0,
-  "descartar_count": 11,
+  "descartar_count": 10,
   "whatsapp_target": "573222739034",
   "whatsapp_auto_dispatched": true,
   "execution_notes": "Contactos reales verificados (WhatsApp directo +57 de solicitantes en San Agustín/Pitalito/Isnos, Circulares Reales SECOP II sin clave y Proyectos Activos Workana/Freelancer) + Auto-envío a WhatsApp 3222739034."
